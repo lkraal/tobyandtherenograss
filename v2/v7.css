@@ -1,0 +1,57 @@
+/* V6: Reno. Sources: Nevada's cobalt flag blue darkened to a night sky (#1a2340), high-desert sand as paper (#f1ebe0),
+   sagebrush silver-green (#7f8f6e), the red neon of the arch's RENO letters (#e63946), Great Basin sunset gold (#f0a640),
+   Sierra / Pyramid Lake blue (#3b6fb6). Rule: midnight = structure, sand = paper, sage = quiet labels, neon red = action,
+   gold and sky only in the hero sky. */
+:root { --cream: #f1ebe0; --cream-2: #e6e8dc; --ink: #1a2340; --ink-soft: #4a5068; --pine: #1a2340; --sage: #7f8f6e; --sand: #d8cfbd; --rust: #e63946; --rust-dark: #c22a36;
+  --midnight: #1a2340; --neon: #e63946; --gold: #f0a640; --sky: #3b6fb6; }
+body { color: #22283d; }
+.site-header { background: rgba(26,35,64,0.95); }
+.brand span { color: var(--gold); }
+h2 { font-family: "Bungee", sans-serif; font-weight: 400; font-size: clamp(1.7rem, 3.4vw, 2.4rem); letter-spacing: 0.02em; color: var(--midnight); }
+h2::after { width: 84px; height: 9px; background: var(--neon); border-radius: 5px; transform: rotate(-2deg); margin-top: 0.5em; }
+.subhead { color: var(--sage); letter-spacing: 0.14em; }
+.section-alt { background: var(--cream-2); }
+.section-dark { background: var(--midnight); color: var(--cream); }
+.section-dark h2 { color: var(--cream); }
+.section-dark a { color: var(--cream); }
+.btn { border-radius: 12px; font-weight: 700; box-shadow: 3px 3px 0 var(--midnight); border-width: 2px; }
+.btn-primary { background: var(--neon); border-color: var(--midnight); color: #fff; }
+.btn-primary:hover { background: var(--rust-dark); border-color: var(--midnight); color: #fff; }
+.btn-ghost { background: var(--cream); color: var(--midnight); border-color: var(--midnight); }
+.btn-ghost:hover { background: #fff; }
+.section-dark .btn { box-shadow: 3px 3px 0 rgba(0,0,0,0.45); }
+.section-dark .btn-primary { color: #fff; border-color: var(--neon); }
+.section-dark .btn-ghost { background: transparent; color: var(--cream); border-color: var(--cream); }
+.show-date { background: var(--midnight); color: var(--cream); font-family: "Bungee", sans-serif; font-size: 0.9rem; }
+.show-month { color: var(--gold); }
+.past-shows summary { color: var(--sage); }
+/* hero: Great Basin sunset, the band standing against the dusk */
+.hero-sticker { color: var(--cream); background:
+  radial-gradient(circle, rgba(26,35,64,0.12) 1.5px, transparent 2.1px) 0 0 / 13px 13px,
+  linear-gradient(180deg, #f6c67a 0%, #ef8f5c 32%, #c9607a 62%, #4b5b92 88%, #2d3a6b 100%); }
+.hero-sticker .hero-inner { padding-top: 44px; }
+.hero-kicker { color: var(--midnight); font-family: "Bungee", sans-serif; font-size: 0.8rem; letter-spacing: 0.2em; }
+.hero-sticker h1 { font-family: "Bungee", sans-serif; font-size: clamp(2.6rem, 7.2vw, 5.4rem); color: #fff6e5; text-shadow: 5px 5px 0 var(--midnight); line-height: 1; }
+.hero-sticker h1 .amp { color: var(--midnight); font-size: 0.55em; }
+.hero-sub { color: var(--midnight); font-weight: 700; margin-bottom: 1.2em; }
+.hero-sticker .btn-primary { background: var(--neon); border-color: var(--midnight); }
+.hero-sticker .btn-ghost { background: #fff6e5; color: var(--midnight); border-color: var(--midnight); }
+.hero-stage { width: 100vw; max-width: none; margin: 18px 0 -4px calc(50% - 50vw); }
+.hero-toby { width: 18%; right: 1%; bottom: -3%; }
+@media (max-width: 700px) { .hero-toby { width: 30%; right: -4%; } }
+.photo-masonry .photo, .sticker { border: 5px solid #fff; box-shadow: 3px 3px 0 rgba(26,35,64,0.18); border-radius: 10px; }
+.photo-masonry .photo:nth-child(3n+1) { transform: rotate(-1deg); } .photo-masonry .photo:nth-child(3n+2) { transform: rotate(0.7deg); }
+.sticker:nth-child(odd) { transform: rotate(-2.5deg); } .sticker:nth-child(even) { transform: rotate(2deg); }
+.video { border: 5px solid #fff; box-shadow: 3px 3px 0 rgba(26,35,64,0.18); }
+.avatar { border: 5px solid #fff; box-shadow: 3px 3px 0 rgba(26,35,64,0.18); background: var(--sand); }
+.member h4 { font-family: "Bungee", sans-serif; font-weight: 400; font-size: 0.95rem; letter-spacing: 0.02em; }
+.site-footer { background: var(--midnight); color: var(--cream); } .site-footer h2 { color: var(--cream); }
+.contact-list a { color: var(--cream); } .contact-list a:hover { color: var(--gold); }
+/* V7: sunset sky over high-desert sand. The band stands on the ground, the title sits in the sky. */
+.hero-sticker { color: var(--midnight); background:
+  radial-gradient(circle, rgba(26,35,64,0.12) 1.5px, transparent 2.1px) 0 0 / 13px 13px,
+  linear-gradient(180deg, #f6c67a 0%, #ef8f5c 30%, #d9a98a 52%, #e4d6bd 70%, #d8cfbd 100%); }
+.hero-kicker { color: var(--midnight); }
+.hero-sticker h1 { color: #fff6e5; text-shadow: 5px 5px 0 var(--midnight); }
+.hero-sticker h1 .amp { color: var(--midnight); }
+.hero-sub { color: var(--midnight); }

@@ -1,0 +1,10 @@
+/* V3b: paper version, sand hero with a rust title */
+.hero-sticker { color: var(--pine); background:
+  radial-gradient(circle, rgba(27,36,32,0.12) 1.5px, transparent 2.1px) 0 0 / 13px 13px, #d9c9a8; }
+.hero-kicker { color: var(--rust); }
+.hero-sticker h1 { color: var(--rust); text-shadow: 5px 5px 0 var(--pine), 10px 10px 0 rgba(0,0,0,0.15); }
+.hero-sticker h1 .amp { color: var(--pine); }
+.hero-sub { color: var(--pine); }
+.hero-sticker .btn-primary { background: var(--pine); border-color: var(--pine); color: var(--cream); }
+.hero-sticker .btn-ghost { background: var(--cream); color: var(--pine); border-color: var(--pine); }
+.hero-sticker .btn-primary, .hero-sticker .btn-ghost { box-shadow: 3px 3px 0 rgba(27,36,32,0.35); }

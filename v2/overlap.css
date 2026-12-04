@@ -1,0 +1,3 @@
+/* buttons sit over the top of the band cutout so the bass scroll is cut by the button, not by the image edge */
+.hero-text { position: relative; z-index: 3; }
+.hero-stage { margin-top: -34px !important; }

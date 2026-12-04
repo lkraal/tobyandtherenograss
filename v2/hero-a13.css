@@ -1,0 +1,15 @@
+/* A13: A3 coral hero, band full width */
+.hero-sticker { color: #fff; background:
+  radial-gradient(ellipse at 15% 20%, rgba(255,187,2,0.35), transparent 50%),
+  radial-gradient(ellipse at 85% 80%, rgba(29,43,83,0.45), transparent 55%),
+  radial-gradient(circle, rgba(29,43,83,0.18) 1.5px, transparent 2.1px) 0 0 / 13px 13px, #e43845; }
+.hero-kicker { color: var(--sun); font-family: "Bungee", sans-serif; font-size: 0.8rem; letter-spacing: 0.2em; }
+.hero-sticker h1 { font-family: "Bungee", sans-serif; color: #fff8e6; -webkit-text-stroke: 0; paint-order: normal; text-shadow: 5px 5px 0 var(--navy), 10px 10px 0 rgba(0,0,0,0.25); line-height: 1; }
+.hero-sticker h1 .amp { color: var(--sun); font-size: 0.55em; }
+.hero-sub { color: #ffe9e6; font-weight: 600; }
+.hero-sticker .btn-primary { background: var(--navy); border-color: var(--navy); color: #fff; box-shadow: 4px 4px 0 rgba(0,0,0,0.3); }
+.hero-sticker .btn-ghost { background: #fff8e6; color: var(--navy); border-color: #fff8e6; box-shadow: 4px 4px 0 rgba(0,0,0,0.3); }
+/* A13: A3 with the band spanning the full viewport width */
+.hero-stage { width: 100vw; max-width: none; margin: 28px 0 -4px calc(50% - 50vw); }
+.hero-toby { width: 18%; right: 1%; bottom: -3%; }
+@media (max-width: 700px) { .hero-toby { width: 30%; right: -4%; } }

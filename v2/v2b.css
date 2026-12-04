@@ -1,0 +1,15 @@
+/* V2b: v2 made consistent. Hero stays loud; the body is one calm system (cream, navy, coral accent). */
+.hero-sticker .hero-inner { padding-top: 40px; }
+.hero-sticker h1 { font-size: clamp(2.6rem, 7.2vw, 5.4rem); }
+.hero-sub { margin-bottom: 1.2em; }
+.hero-stage { margin-top: 18px; }
+.section-alt { background: #fffdf5; }
+.section-dark { background: var(--navy); }
+.section-dark h2, .section-dark p { color: #fff; }
+.section-dark .btn-primary { background: var(--coral); border-color: var(--coral); color: #fff; box-shadow: 4px 4px 0 rgba(0,0,0,0.35); }
+.section-dark .btn-ghost { border-color: #fff; color: #fff; box-shadow: 4px 4px 0 rgba(0,0,0,0.35); }
+.show-month { color: var(--coral); }
+.subhead { color: var(--navy); }
+.photo-masonry .photo { transform: none !important; }
+.sticker:nth-child(odd) { transform: rotate(-2deg); } .sticker:nth-child(even) { transform: rotate(1.5deg); }
+.site-footer { background: var(--navy); }

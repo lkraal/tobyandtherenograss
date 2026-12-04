@@ -1,0 +1,36 @@
+/* V3: best of both. The die-cut hero idea in the original site's palette and typography. */
+.hero-sticker { color: var(--cream); background:
+  radial-gradient(ellipse at 15% 15%, rgba(217,201,168,0.28), transparent 50%),
+  radial-gradient(circle, rgba(27,36,32,0.16) 1.5px, transparent 2.1px) 0 0 / 13px 13px, #b5542b; }
+.hero-sticker .hero-inner { padding-top: 44px; }
+.hero-kicker { color: var(--sand); font-family: "Bungee", sans-serif; font-size: 0.8rem; letter-spacing: 0.2em; }
+.hero-sticker h1 { font-family: "Bungee", sans-serif; font-size: clamp(2.6rem, 7.2vw, 5.4rem); color: var(--cream); text-shadow: 5px 5px 0 var(--pine), 10px 10px 0 rgba(0,0,0,0.2); line-height: 1; }
+.hero-sticker h1 .amp { color: var(--sand); font-size: 0.55em; }
+.hero-sub { color: #f3e4d2; font-weight: 600; margin-bottom: 1.2em; }
+.hero-sticker .btn-primary { background: var(--pine); border-color: var(--pine); color: var(--cream); }
+.hero-sticker .btn-ghost { background: var(--cream); color: var(--pine); border-color: var(--cream); }
+.hero-stage { width: 100vw; max-width: none; margin: 18px 0 -4px calc(50% - 50vw); }
+.hero-toby { width: 18%; right: 1%; bottom: -3%; }
+@media (max-width: 700px) { .hero-toby { width: 30%; right: -4%; } }
+.photo-masonry .photo, .sticker { border: 5px solid #fff; box-shadow: 0 6px 16px rgba(0,0,0,0.16); border-radius: 10px; }
+.sticker:nth-child(odd) { transform: rotate(-2deg); } .sticker:nth-child(even) { transform: rotate(1.5deg); }
+/* body update: poster lettering and hard-shadow buttons, original palette */
+h2 { font-family: "Bungee", sans-serif; font-weight: 400; font-size: clamp(1.7rem, 3.4vw, 2.4rem); letter-spacing: 0.02em; color: var(--pine); }
+h2::after { width: 84px; height: 9px; background: var(--rust); border-radius: 5px; transform: rotate(-2deg); margin-top: 0.5em; }
+.section-dark h2, .site-footer h2 { color: var(--cream); }
+.subhead { letter-spacing: 0.14em; }
+.btn { border-radius: 12px; font-weight: 700; box-shadow: 3px 3px 0 var(--pine); border-width: 2px; }
+.btn-primary { background: var(--rust); border-color: var(--pine); color: #fff; }
+.btn-primary:hover { background: var(--rust-dark); border-color: var(--pine); color: #fff; }
+.btn-ghost { background: var(--cream); color: var(--pine); border-color: var(--pine); }
+.btn-ghost:hover { background: #fff; }
+.section-dark .btn { box-shadow: 3px 3px 0 rgba(0,0,0,0.45); }
+.section-dark .btn-primary { color: #fff; border-color: var(--rust); }
+.section-dark .btn-ghost { background: transparent; color: var(--cream); border-color: var(--cream); }
+.hero-sticker .btn-primary { background: var(--pine); border-color: var(--pine); color: var(--cream); box-shadow: 3px 3px 0 rgba(0,0,0,0.35); }
+.hero-sticker .btn-ghost { background: var(--cream); color: var(--pine); border-color: var(--pine); box-shadow: 3px 3px 0 rgba(0,0,0,0.35); }
+.show-date { font-family: "Bungee", sans-serif; font-size: 0.9rem; }
+.member h4 { font-family: "Bungee", sans-serif; font-weight: 400; font-size: 0.95rem; letter-spacing: 0.02em; }
+.video { border: 5px solid #fff; box-shadow: 3px 3px 0 rgba(27,36,32,0.18); }
+.avatar { border: 5px solid #fff; box-shadow: 3px 3px 0 rgba(27,36,32,0.18); }
+.photo-masonry .photo, .sticker { box-shadow: 3px 3px 0 rgba(27,36,32,0.18); }

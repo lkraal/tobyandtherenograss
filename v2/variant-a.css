@@ -1,0 +1,22 @@
+@import url("common.css");
+:root { --sun: #ffbb02; --coral: #e43845; --navy: #1d2b53; --mint: #b2dfdc; --aqua: #75e3db; --cream: #fff8e6; --cream-2: #fdeec2; --ink: #1d2b53; --ink-soft: #3e4a74; --rust: #e43845; --rust-dark: #c22a36; --sage: #e43845; --pine: #1d2b53; --sand: #ffbb02;
+  --font-display: "Lilita One", "Arial Black", sans-serif; --font-body: "Nunito", "Helvetica Neue", Arial, sans-serif; }
+body { background: var(--cream); }
+.site-header { background: var(--navy); } .brand span { color: var(--sun); } .nav-links a { color: #fff; }
+.hero-sticker { background: var(--sun); color: var(--navy);
+  background-image: radial-gradient(circle, rgba(29,43,83,0.16) 1.6px, transparent 2.2px); background-size: 14px 14px; }
+.hero-kicker { color: var(--navy); font-family: var(--font-display); letter-spacing: 0.18em; font-size: 1rem; }
+.hero-sticker h1 { font-family: var(--font-display); font-weight: 400; color: var(--coral); -webkit-text-stroke: 12px #fff; paint-order: stroke fill; text-shadow: 0 8px 0 rgba(29,43,83,0.9); }
+.hero-sticker h1 .amp { color: var(--navy); }
+.hero-sub { color: var(--navy); font-weight: 700; }
+.btn-primary { background: var(--coral); border-color: var(--navy); color: #fff; box-shadow: 4px 4px 0 var(--navy); }
+.btn-ghost { background: #fff; color: var(--navy); border-color: var(--navy); box-shadow: 4px 4px 0 var(--navy); }
+h2 { font-family: var(--font-display); font-weight: 400; color: var(--navy); font-size: clamp(2.2rem, 4.5vw, 3.2rem); }
+h2::after { display: block; width: 90px; height: 10px; background: var(--coral); border-radius: 5px; transform: rotate(-2deg); }
+.section-alt { background: var(--mint); } .section-dark { background: var(--coral); } .section-dark h2 { color: #fff; }
+.section-dark .btn-ghost { background: transparent; color: #fff; border-color: #fff; box-shadow: 4px 4px 0 rgba(0,0,0,0.25); }
+.show-date { background: var(--navy); color: #fff; } .show-month { color: var(--sun); }
+.site-footer { background: var(--navy); } .contact-list a:hover { color: var(--sun); }
+.subhead { color: var(--coral); font-family: var(--font-display); font-weight: 400; letter-spacing: 0.12em; }
+.video { border: 5px solid #fff; box-shadow: 0 6px 16px rgba(0,0,0,0.18); }
+.member h4 { font-family: var(--font-display); font-weight: 400; }
