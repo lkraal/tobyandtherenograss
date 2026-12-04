@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-  <link href="static/css/main.css?v=6" rel="stylesheet">
+  <link href="static/css/main.css?v=7" rel="stylesheet">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -246,18 +246,31 @@
     </div>
   </section>
 
-  <!-- PHOTOS. Drop images into static/images/photos/ and replace each placeholder with
-       <a class="photo" href="static/images/photos/01.jpg"><img src="static/images/photos/01.jpg" alt="..." loading="lazy"></a> -->
+  <!-- PHOTOS. Each tile links to the full-size image (opened in the lightbox). Add a photo: put
+       name.jpg (1600 px) and name-thumb.jpg (800 px) in static/images/photos/ and copy one <a class="photo"> line. -->
   <section class="section section-alt" id="photos">
     <div class="container">
       <h2>Photos</h2>
-      <div class="photo-grid">
-        <div class="photo placeholder"><span>Photo</span></div>
-        <div class="photo placeholder"><span>Photo</span></div>
-        <div class="photo placeholder"><span>Photo</span></div>
-        <div class="photo placeholder"><span>Photo</span></div>
-        <div class="photo placeholder"><span>Photo</span></div>
-        <div class="photo placeholder"><span>Photo</span></div>
+      <div class="photo-masonry gallery">
+        <a class="photo" href="static/images/photos/01-black-rabbit.jpg" data-caption="The band in front of Black Rabbit Mead Co., Reno"><img src="static/images/photos/01-black-rabbit-thumb.jpg" alt="The band in front of Black Rabbit Mead Co., Reno" loading="lazy"></a>
+        <a class="photo" href="static/images/photos/02-street.jpg" data-caption="The band on a Reno street"><img src="static/images/photos/02-street-thumb.jpg" alt="The band on a Reno street" loading="lazy"></a>
+        <a class="photo" href="static/images/photos/03-hillside.jpg" data-caption="The band in the sagebrush above Reno"><img src="static/images/photos/03-hillside-thumb.jpg" alt="The band in the sagebrush above Reno" loading="lazy"></a>
+        <a class="photo" href="static/images/photos/04-gazebo.jpg" data-caption="On stage at a summer festival, August 2026"><img src="static/images/photos/04-gazebo-thumb.jpg" alt="On stage at a summer festival, August 2026" loading="lazy"></a>
+        <a class="photo" href="static/images/photos/05-fiddle.jpg" data-caption="Ryan Cass on fiddle"><img src="static/images/photos/05-fiddle-thumb.jpg" alt="Ryan Cass on fiddle" loading="lazy"></a>
+        <a class="photo" href="static/images/photos/06-guitar.jpg" data-caption="Al Beckman on guitar"><img src="static/images/photos/06-guitar-thumb.jpg" alt="Al Beckman on guitar" loading="lazy"></a>
+        <a class="photo" href="static/images/photos/07-banjo.jpg" data-caption="Kevin Hogan on banjo"><img src="static/images/photos/07-banjo-thumb.jpg" alt="Kevin Hogan on banjo" loading="lazy"></a>
+        <a class="photo" href="static/images/photos/08-toby-stage.jpg" data-caption="Toby at the stage"><img src="static/images/photos/08-toby-stage-thumb.jpg" alt="Toby at the stage" loading="lazy"></a>
+        <a class="photo" href="static/images/photos/09-toby-tux.jpg" data-caption="Toby in a tuxedo"><img src="static/images/photos/09-toby-tux-thumb.jpg" alt="Toby in a tuxedo" loading="lazy"></a>
+        <a class="photo" href="static/images/photos/10-rehearsal.jpg" data-caption="Rehearsal in the garage"><img src="static/images/photos/10-rehearsal-thumb.jpg" alt="Rehearsal in the garage" loading="lazy"></a>
+      </div>
+      <h3 class="subhead center" style="margin-top:48px">Toby stickers</h3>
+      <div class="sticker-row gallery">
+        <a class="sticker" href="static/images/stickers/01.jpg" data-caption="Toby sticker"><img src="static/images/stickers/01-thumb.jpg" alt="Toby and the Reno Grass sticker design" loading="lazy"></a>
+        <a class="sticker" href="static/images/stickers/02.jpg" data-caption="Toby sticker"><img src="static/images/stickers/02-thumb.jpg" alt="Toby and the Reno Grass sticker design" loading="lazy"></a>
+        <a class="sticker" href="static/images/stickers/03.jpg" data-caption="Toby sticker"><img src="static/images/stickers/03-thumb.jpg" alt="Toby and the Reno Grass sticker design" loading="lazy"></a>
+        <a class="sticker" href="static/images/stickers/04.jpg" data-caption="Toby sticker"><img src="static/images/stickers/04-thumb.jpg" alt="Toby and the Reno Grass sticker design" loading="lazy"></a>
+        <a class="sticker" href="static/images/stickers/05.jpg" data-caption="Toby sticker"><img src="static/images/stickers/05-thumb.jpg" alt="Toby and the Reno Grass sticker design" loading="lazy"></a>
+        <a class="sticker" href="static/images/stickers/06.jpg" data-caption="Toby sticker"><img src="static/images/stickers/06-thumb.jpg" alt="Toby and the Reno Grass sticker design" loading="lazy"></a>
       </div>
     </div>
   </section>
@@ -350,7 +363,15 @@
   </div>
 </footer>
 
-<script src="static/js/main.js"></script>
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" aria-label="Close">&times;</button>
+  <button class="lb-prev" aria-label="Previous">&#8249;</button>
+  <img class="lb-img" alt="">
+  <button class="lb-next" aria-label="Next">&#8250;</button>
+  <p class="lb-caption"></p>
+</div>
+
+<script src="static/js/main.js?v=2"></script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "e1113c9dabb843c6b1d5d2c6611a7a12"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
