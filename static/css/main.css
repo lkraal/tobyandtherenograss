@@ -342,3 +342,12 @@ h2::after {
 .lb-prev { left: 4px; top: 50%; transform: translateY(-50%); }
 .lb-next { right: 4px; top: 50%; transform: translateY(-50%); }
 @media (max-width: 600px) { .lightbox button { font-size: 2.2rem; } .lb-prev, .lb-next { top: auto; bottom: 36px; transform: none; } }
+
+/* FAQ */
+.faq { display: grid; gap: 10px; }
+.faq-item { background: var(--cream); border: 1px solid rgba(31,42,34,0.12); border-radius: 12px; padding: 14px 18px; }
+.faq-item summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; color: var(--rust); font-weight: 400; flex: none; }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item p { margin: 10px 0 2px; color: var(--ink-soft); }

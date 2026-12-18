@@ -50,3 +50,14 @@ Domain: `tobyandtherenograss.com`, DNS at Cloudflare. The `CNAME` file in the re
    - `CNAME` record for `www` pointing to `lkraal.github.io`
 2. In the repo on GitHub: Settings, Pages, tick "Enforce HTTPS" once the certificate is issued (minutes to an hour).
 3. Cloudflare SSL/TLS mode must be "Full" if the proxy is ever turned on; "Flexible" causes a redirect loop.
+
+## Event structured data
+
+`index.html` carries a schema.org `MusicEvent` block per upcoming public show, between the
+`events-jsonld` markers in `<head>`. After editing the Upcoming list, regenerate it:
+
+```sh
+python3 scripts/gen_event_schema.py
+```
+
+Shows titled "Private Event" and TBA entries are skipped on purpose.
