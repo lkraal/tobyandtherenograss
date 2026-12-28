@@ -48,13 +48,21 @@ def parse_show(li):
     }
     if times and times.group(2):
         ev["endDate"] = at(times.group(2))
+    desc = (f"Live bluegrass from Toby and the Reno Grass at {title} in {locality}, {region}: "
+            "guitar, banjo, mandolin, fiddle and upright bass, with five-part harmonies.")
     if note:
-        ev["description"] = strip(note.group(1))
+        desc += " " + strip(note.group(1))
+    ev["description"] = desc
     tickets = re.search(r'<a class="btn btn-small" href="([^"]+)"', li)
+    free = bool(note and "free" in note.group(1).lower())
     if tickets:
-        ev["offers"] = {"@type": "Offer", "url": tickets.group(1), "availability": "https://schema.org/InStock"}
-    elif note and "free" in note.group(1).lower():
+        ev["offers"] = {"@type": "Offer", "url": tickets.group(1), "availability": "https://schema.org/InStock",
+                        "validFrom": datetime.now(TZ).date().isoformat()}
+    elif free:
         ev["isAccessibleForFree"] = True
+        ev["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "USD",
+                        "url": "https://tobyandtherenograss.com/#shows", "availability": "https://schema.org/InStock",
+                        "validFrom": datetime.now(TZ).date().isoformat()}
     return ev
 
 def main():
