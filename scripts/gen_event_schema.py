@@ -49,7 +49,7 @@ def parse_show(li):
     if times and times.group(2):
         ev["endDate"] = at(times.group(2))
     desc = (f"Live bluegrass from Toby and the Reno Grass at {title} in {locality}, {region}: "
-            "guitar, banjo, mandolin, fiddle and upright bass, with five-part harmonies.")
+            "guitar, banjo, mandolin, fiddle and upright bass, tight harmonies and hot picking.")
     if note:
         desc += " " + strip(note.group(1))
     ev["description"] = desc
